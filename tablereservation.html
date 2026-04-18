@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Reservation</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+<!-- HEADER -->
+
+<h2 class="hotel-title">Hotel Jalsagar</h2>
+
+<!-- NAVBAR -->
+
+<div class="topnav" id="myTopnav">
+
+<a href="index.html" class="active">Home</a>
+<a href="about us.html">About us</a>
+<a href="history.html">History</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="service.html">Service</a>
+<a href="contact.html">Contact</a>
+<a href="feedback.html">Feedback</a>
+<a href="order.html">Order</a>
+<a href="tablereservation.html">Table Reservation</a>
+<a href="announcement.html">Announcement</a>
+<a href="admin.html">Admin</a>
+
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+<i class="fa fa-bars"></i>
+</a>
+
+</div>
+
+<!-- SLIDER -->
+
+<div class="slider">
+<div class="slides">
+<img src="images/jal.jpg" alt="Hotel Jalsagar">
+</div>
+</div>
+
+
+<div class="reservation-container">
+    <h1>Reserve Your Table</h1>
+
+    <form id="reservationForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" required>
+
+        <label for="date">Reservation Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Reservation Time</label>
+        <input type="time" id="time" required>
+
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests" min="1" required>
+
+        <label for="message">Special Request</label>
+        <textarea id="message" placeholder="Any special requests..."></textarea>
+
+        <button type="submit">Book Table</button>
+<a href="index.html" class="back-btn">
+    <i class="fas fa-arrow-left"></i> Back
+</a>
+    </form>
+
+  <div id="responseMessage"></div>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script src="reservation.js"></script>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="footer-row">
+
+<div class="footer-col">
+<h4>Hotel Jalsagar</h4>
+<ul>
+<li><a href="about us.html">About Us</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="developer.html">Developer</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h4>Services</h4>
+<ul>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h4>Address</h4>
+<ul>
+<li><a href="https://maps.google.com/?q=Hotel+Jalsagar+Satara">Satara-Medha Road</a></li>
+<li><a href="tel:+919823329033">+91 98233 29033</a></li>
+<li><a href="mailto:info@hoteljalsagar.com">info@hoteljalsagar.com</a></li>
+
+</ul>
+</div>
+
+<div class="footer-col">
+<h4>Follow Us</h4>
+
+<div class="social-links">
+ <a href="https://www.facebook.com/p/Hotel-Jalsagar-100063871367185/"><i class="fab fa-facebook-f"></i></a>
+ <a href="https://www.instagram.com/hotel_jalsagar_satara_?igsh=OGhxczFlZnN4ejVt"><i class="fab fa-instagram"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+<script>
+
+function myFunction(){
+
+var x=document.getElementById("myTopnav");
+
+if(x.className==="topnav"){
+x.className+=" responsive";
+}
+else{
+x.className="topnav";
+}
+
+}
+
+</script>
+
+</body>
+</html>
